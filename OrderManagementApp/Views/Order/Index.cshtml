@@ -1,0 +1,53 @@
+﻿@model List<OrderManagementApp.Data.Order>
+
+@{
+    ViewData["Title"] = "Staff assigned orders";
+}
+
+<h2 class="mb-4">My Assigned Orders</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">
+        You have no assigned orders.
+    </div>
+}
+else
+{
+    <table class="table table-hover align-middle">
+        <thead class="table-light">
+            <tr>
+                <th>Order</th>
+                <th>Customer</th>
+                <th>Date</th>
+                <th class="text-center">Items</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var order in Model)
+            {
+                <tr>
+                    <td class="fw-semibold">
+                        #@order.Id
+                    </td>
+
+                    <td>
+                        @order?.Customer?.User?.Username
+                    </td>
+
+                    <td>
+                        <span class="text-muted">
+                            @order?.OrderDate.ToString("dd MMM yyyy, HH:mm")
+                        </span>
+                    </td>
+
+                    <td class="text-center">
+                       <a asp-action="Details" asp-route-orderId="@order?.Id" class="btn btn-sm btn-outline-primary">
+                            View
+                       </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

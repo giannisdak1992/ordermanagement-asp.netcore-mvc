@@ -1,0 +1,121 @@
+﻿@model PaginatedResult<OrderManagementApp.Data.User>
+
+@{
+    ViewData["Title"] = "Users";
+}
+
+<h2 class="mb-3">Users</h2>
+
+<form method="get" asp-action="Users" class="row g-2 mb-4">
+    <div class="col-md-3">
+        <input name="Username" value="@Context.Request.Query["Username"]"
+               class="form-control" placeholder="Username" />
+    </div>
+
+    <div class="col-md-3">
+        <input name="Email" value="@Context.Request.Query["Email"]"
+               class="form-control" placeholder="Email" />
+    </div>
+
+    <div class="col-md-3">
+        <select name="UserRole" class="form-select">
+            <option value="">All Roles</option>
+            <option value="Admin"
+                    selected="@(Context.Request.Query["UserRole"] == "Admin")">Admin</option>
+            <option value="Staff"
+                    selected="@(Context.Request.Query["UserRole"] == "Staff")">Staff</option>
+            <option value="Customer"
+                    selected="@(Context.Request.Query["UserRole"] == "Customer")">Customer</option>
+        </select>
+    </div>
+
+    <div class="col-md-2">
+        <button type="submit" class="btn btn-primary w-100">Filter</button>
+    </div>
+</form>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Username</th>
+            <th>Email</th>
+            <th>Name</th>
+            <th>Role</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.Data.Any())
+        {
+            foreach (var user in Model.Data)
+            {
+                <tr>
+                    <td>@user.Username</td>
+                    <td>@user.Email</td>
+                    <td>@user.Firstname @user.Lastname</td>
+                    <td>@user.UserRole</td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="4" class="text-center">No users found</td>
+            </tr>
+        }
+    </tbody>
+</table>
+@{
+    int totalPages = (int)Math.Ceiling(
+        (double)Model.TotalRecords / Model.PageSize
+    );
+}
+
+@if (totalPages > 1)
+{
+    <nav>
+        <ul class="pagination justify-content-center">
+
+           
+            <li class="page-item @(Model.PageNumber == 1 ? "disabled" : "")">
+                <a class="page-link"
+                   asp-action="Users"
+                      @* //If we are on the page number 3 then we need to go to the previous, so we need number 2. it is a link for the previous page *@
+                   asp-route-pageNumber="@(Model.PageNumber - 1)" 
+                   asp-route-pageSize="@Model.PageSize"
+                   asp-route-Username="@Context.Request.Query["Username"]"
+                   asp-route-Email="@Context.Request.Query["Email"]"
+                   asp-route-UserRole="@Context.Request.Query["UserRole"]">
+                    Previous
+                </a>
+            </li>
+
+            @for (int i = 1; i <= totalPages; i++)
+            {
+                <li class="page-item @(i == Model.PageNumber ? "active" : "")">
+                    <a class="page-link"
+                       asp-action="Users"
+                       asp-route-pageNumber="@i"
+                       asp-route-pageSize="@Model.PageSize"
+                       asp-route-Username="@Context.Request.Query["Username"]"
+                       asp-route-Email="@Context.Request.Query["Email"]"
+                       asp-route-UserRole="@Context.Request.Query["UserRole"]">
+                        @i
+                    </a>
+                </li>
+            }
+
+            <li class="page-item @(Model.PageNumber == totalPages ? "disabled" : "")">
+                <a class="page-link"
+                   asp-action="Users"
+                   asp-route-pageNumber="@(Model.PageNumber + 1)"
+                   asp-route-pageSize="@Model.PageSize"
+                   asp-route-Username="@Context.Request.Query["Username"]"
+                   asp-route-Email="@Context.Request.Query["Email"]"
+                   asp-route-UserRole="@Context.Request.Query["UserRole"]">
+                    Next
+                </a>
+            </li>
+
+        </ul>
+    </nav>
+}

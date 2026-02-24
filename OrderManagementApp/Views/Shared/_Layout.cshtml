@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] | Order Management</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="d-flex flex-column min-vh-100 bg-light">
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm mb-4">
+            <div class="container">
+
+                <!-- Brand -->
+                @if (User.IsInRole("Admin"))
+                {
+                    <a class="navbar-brand fw-bold" asp-controller="Admin" asp-action="Dashboard">
+                        📦 OrderManagement
+                    </a>
+                }
+                else if (User.IsInRole("Customer"))
+                {
+                    <a class="navbar-brand fw-bold" asp-controller="Home" asp-action="Index">
+                        📦 OrderManagement
+                    </a>
+                }
+
+                <!-- Mobile toggle -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+
+                    @if (User.Identity != null && User.Identity.IsAuthenticated)
+                    {
+                        <ul class="navbar-nav align-items-center gap-2">
+
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link" asp-controller="Order" asp-action="AllOrders">
+                                        📋 Orders
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" asp-controller="User" asp-action="Users">
+                                        👥 Users
+                                    </a>
+                                </li>
+                            }
+
+                            <li class="nav-item text-primary small me-2">
+                                Welcome,
+                                <span class="fw-semibold">@User.Identity.Name</span>
+                            </li>
+
+                            <li class="nav-item">
+                                <form asp-controller="User" asp-action="LogOut" method="get">
+                                    <button type="submit" class="btn btn-outline-danger btn-sm">
+                                        Log out
+                                    </button>
+                                </form>
+                            </li>
+
+                        </ul>
+                    }
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main content -->
+    <main class="container flex-fill my-4">
+        @RenderBody()
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-top py-3 bg-white mt-auto">
+        <div class="container text-center text-muted small">
+            © <span id="year"></span> OrderManagementApp • ASP.NET Core MVC
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

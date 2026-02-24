@@ -1,0 +1,1030 @@
+[04-01-2026 17:10:12 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 17:10:13 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 17:10:13 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 17:10:13 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 17:10:13 INF] Hosting environment: Development 
+ [04-01-2026 17:10:13 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 17:10:15 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 17:10:16 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:10:16 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:10:16 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 17:10:16 INF] Executing ViewResult, running view Login. 
+ [04-01-2026 17:10:17 INF] Executed ViewResult - view Login executed in 523.024ms. 
+ [04-01-2026 17:10:17 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 1038.8591ms 
+ [04-01-2026 17:10:17 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:10:17 INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 1483.381ms 
+ [04-01-2026 17:10:17 INF] Request starting HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [04-01-2026 17:10:17 INF] Request starting HTTP/2 GET https://localhost:5001/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null 
+ [04-01-2026 17:10:17 INF] Request starting HTTP/2 GET https://localhost:5001/OrderManagementApp.styles.css?v=TVqito3xdptBxwtV3mSHijQCnv2iGpFhCMaW_vuwEUc - null null 
+ [04-01-2026 17:10:17 INF] Request starting HTTP/2 GET https://localhost:5001/lib/jquery/dist/jquery.min.js - null null 
+ [04-01-2026 17:10:17 INF] Request starting HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null 
+ [04-01-2026 17:10:17 INF] Request starting HTTP/2 GET https://localhost:5001/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [04-01-2026 17:10:17 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 17:10:17 INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\css\site.css' 
+ [04-01-2026 17:10:17 INF] Sending file. Request path: '/OrderManagementApp.styles.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\obj\Debug\net10.0\scopedcss\bundle\OrderManagementApp.styles.css' 
+ [04-01-2026 17:10:17 INF] Sending file. Request path: '/js/site.js'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\js\site.js' 
+ [04-01-2026 17:10:17 INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css' 
+ [04-01-2026 17:10:17 INF] Request finished HTTP/2 GET https://localhost:5001/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 87.5289ms 
+ [04-01-2026 17:10:17 INF] Request finished HTTP/2 GET https://localhost:5001/OrderManagementApp.styles.css?v=TVqito3xdptBxwtV3mSHijQCnv2iGpFhCMaW_vuwEUc - 200 1109 text/css 89.941ms 
+ [04-01-2026 17:10:17 INF] Request finished HTTP/2 GET https://localhost:5001/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 88.4531ms 
+ [04-01-2026 17:10:17 INF] Request finished HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - 200 162720 text/css 106.3057ms 
+ [04-01-2026 17:10:17 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 182.155ms 
+ [04-01-2026 17:10:17 INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js' 
+ [04-01-2026 17:10:17 INF] Request finished HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 78468 text/javascript 266.9239ms 
+ [04-01-2026 17:10:17 INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\lib\jquery\dist\jquery.min.js' 
+ [04-01-2026 17:10:17 INF] Request finished HTTP/2 GET https://localhost:5001/lib/jquery/dist/jquery.min.js - 200 89501 text/javascript 356.3549ms 
+ [04-01-2026 17:10:17 INF] Request starting HTTP/2 GET https://localhost:5001/favicon.ico - null null 
+ [04-01-2026 17:10:17 INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\favicon.ico' 
+ [04-01-2026 17:10:17 INF] Request finished HTTP/2 GET https://localhost:5001/favicon.ico - 200 5430 image/x-icon 30.8781ms 
+ [04-01-2026 17:11:07 INF] Request starting HTTP/2 POST https://localhost:5001/ - application/x-www-form-urlencoded 248 
+ [04-01-2026 17:11:07 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:11:07 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(OrderManagementApp.DTO.UserLoginDTO) on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:11:08 WRN] No store type was specified for the decimal property 'UnitPrice' on entity type 'OrderItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 17:11:08 WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 17:11:09 INF] Executed DbCommand (221ms) [Parameters=[@username='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[InsertedAt], [u].[Lastname], [u].[ModifiedAt], [u].[Password], [u].[UserRole], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [04-01-2026 17:11:09 INF] User:  found and returned. 
+ [04-01-2026 17:11:09 INF] Executing ViewResult, running view Login. 
+ [04-01-2026 17:11:09 INF] Executed ViewResult - view Login executed in 18.4546ms. 
+ [04-01-2026 17:11:09 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 2183.0664ms 
+ [04-01-2026 17:11:09 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:11:09 INF] Request finished HTTP/2 POST https://localhost:5001/ - 200 null text/html; charset=utf-8 2268.2958ms 
+ [04-01-2026 17:11:09 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 17:11:09 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 25.6768ms 
+ [04-01-2026 17:11:31 INF] Request starting HTTP/2 POST https://localhost:5001/ - application/x-www-form-urlencoded 251 
+ [04-01-2026 17:11:31 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:11:31 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(OrderManagementApp.DTO.UserLoginDTO) on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:11:32 INF] Executed DbCommand (21ms) [Parameters=[@username='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[InsertedAt], [u].[Lastname], [u].[ModifiedAt], [u].[Password], [u].[UserRole], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [04-01-2026 17:11:32 INF] User:  found and returned. 
+ [04-01-2026 17:11:32 INF] Executing ViewResult, running view Login. 
+ [04-01-2026 17:11:32 INF] Executed ViewResult - view Login executed in 7.3614ms. 
+ [04-01-2026 17:11:32 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 178.8256ms 
+ [04-01-2026 17:11:32 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:11:32 INF] Request finished HTTP/2 POST https://localhost:5001/ - 200 null text/html; charset=utf-8 206.3977ms 
+ [04-01-2026 17:11:32 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 17:11:32 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.6022ms 
+ [04-01-2026 17:11:44 INF] Request starting HTTP/2 GET https://localhost:5001/Customer/Signup - null null 
+ [04-01-2026 17:11:44 INF] Executing endpoint 'OrderManagementApp.Controllers.CustomerController.Signup (OrderManagementApp)' 
+ [04-01-2026 17:11:44 INF] Route matched with {action = "Signup", controller = "Customer"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Signup() on controller OrderManagementApp.Controllers.CustomerController (OrderManagementApp). 
+ [04-01-2026 17:11:44 INF] Executing ViewResult, running view Signup. 
+ [04-01-2026 17:11:44 INF] Executed ViewResult - view Signup executed in 70.3283ms. 
+ [04-01-2026 17:11:44 INF] Executed action OrderManagementApp.Controllers.CustomerController.Signup (OrderManagementApp) in 75.8568ms 
+ [04-01-2026 17:11:44 INF] Executed endpoint 'OrderManagementApp.Controllers.CustomerController.Signup (OrderManagementApp)' 
+ [04-01-2026 17:11:44 INF] Request finished HTTP/2 GET https://localhost:5001/Customer/Signup - 200 null text/html; charset=utf-8 111.8816ms 
+ [04-01-2026 17:11:44 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 17:11:44 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 16.7699ms 
+ [04-01-2026 17:13:00 INF] Request starting HTTP/2 POST https://localhost:5001/Customer/Signup - application/x-www-form-urlencoded 368 
+ [04-01-2026 17:13:00 INF] Executing endpoint 'OrderManagementApp.Controllers.CustomerController.Signup (OrderManagementApp)' 
+ [04-01-2026 17:13:00 INF] Route matched with {action = "Signup", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Signup(OrderManagementApp.DTO.CustomerSignupDTO) on controller OrderManagementApp.Controllers.CustomerController (OrderManagementApp). 
+ [04-01-2026 17:13:00 INF] Executed DbCommand (28ms) [Parameters=[@username='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[InsertedAt], [u].[Lastname], [u].[ModifiedAt], [u].[Password], [u].[UserRole], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @username 
+ [04-01-2026 17:13:01 INF] Executed DbCommand (27ms) [Parameters=[@Afm='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Afm], [c].[City], [c].[InsertedAt], [c].[ModifiedAt], [c].[PhoneNumber], [c].[UserId]
+FROM [Customers] AS [c]
+WHERE [c].[Afm] = @Afm 
+ [04-01-2026 17:13:01 INF] Executed DbCommand (42ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [Firstname], [Lastname], [Password], [UserRole], [Username])
+OUTPUT INSERTED.[Id], INSERTED.[InsertedAt], INSERTED.[ModifiedAt]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5); 
+ [04-01-2026 17:13:01 INF] Executed DbCommand (11ms) [Parameters=[@p6='?' (Size = 4000), @p7='?' (Size = 450), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Customers] ([Address], [Afm], [City], [PhoneNumber], [UserId])
+OUTPUT INSERTED.[Id], INSERTED.[InsertedAt], INSERTED.[ModifiedAt]
+VALUES (@p6, @p7, @p8, @p9, @p10); 
+ [04-01-2026 17:13:01 INF] Customer: OrderManagementApp.Data.Customer signed up successfully 
+ [04-01-2026 17:13:01 INF] Executing RedirectResult, redirecting to /. 
+ [04-01-2026 17:13:01 INF] Executed action OrderManagementApp.Controllers.CustomerController.Signup (OrderManagementApp) in 1224.4564ms 
+ [04-01-2026 17:13:01 INF] Executed endpoint 'OrderManagementApp.Controllers.CustomerController.Signup (OrderManagementApp)' 
+ [04-01-2026 17:13:01 INF] Request finished HTTP/2 POST https://localhost:5001/Customer/Signup - 302 0 null 1266.4749ms 
+ [04-01-2026 17:13:01 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 17:13:01 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:13:01 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:13:01 INF] Executing ViewResult, running view Login. 
+ [04-01-2026 17:13:01 INF] Executed ViewResult - view Login executed in 3.7628ms. 
+ [04-01-2026 17:13:01 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 6.9835ms 
+ [04-01-2026 17:13:01 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:13:01 INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 23.5003ms 
+ [04-01-2026 17:13:01 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 17:13:01 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 13.2105ms 
+ [04-01-2026 17:13:14 INF] Request starting HTTP/2 POST https://localhost:5001/ - application/x-www-form-urlencoded 251 
+ [04-01-2026 17:13:14 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:13:14 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(OrderManagementApp.DTO.UserLoginDTO) on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:13:14 INF] Executed DbCommand (28ms) [Parameters=[@username='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[InsertedAt], [u].[Lastname], [u].[ModifiedAt], [u].[Password], [u].[UserRole], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [04-01-2026 17:13:15 INF] User: Giannis_1992 found and returned. 
+ [04-01-2026 17:13:15 INF] AuthenticationScheme: Cookies signed in. 
+ [04-01-2026 17:13:15 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 17:13:15 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 166.7707ms 
+ [04-01-2026 17:13:15 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:13:15 INF] Request finished HTTP/2 POST https://localhost:5001/ - 302 0 null 195.9904ms 
+ [04-01-2026 17:13:15 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 17:13:15 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 17:13:15 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 17:13:15 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 26.416ms 
+ [04-01-2026 17:13:15 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 17:13:15 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 12.6541ms 
+ [04-01-2026 17:13:15 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 17:25:08 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 17:25:08 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 17:25:08 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 17:25:08 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 17:25:08 INF] Hosting environment: Development 
+ [04-01-2026 17:25:08 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 17:25:10 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 17:25:10 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:25:10 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:25:11 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 17:25:11 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 17:25:11 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 522.3485ms 
+ [04-01-2026 17:25:11 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:25:11 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 1062.5145ms 
+ [04-01-2026 17:25:11 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 17:25:11 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 17:25:11 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 17:25:11 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 35.4168ms 
+ [04-01-2026 17:25:11 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 17:25:11 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 16.8224ms 
+ [04-01-2026 17:25:11 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 17:25:40 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 17:25:40 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:25:40 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:25:40 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 17:25:40 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 15.6806ms 
+ [04-01-2026 17:25:40 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:25:40 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 36.4262ms 
+ [04-01-2026 17:25:40 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 17:25:40 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 17:25:40 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 17:25:40 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 14.7209ms 
+ [04-01-2026 17:25:40 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 17:25:40 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 8.6962ms 
+ [04-01-2026 17:25:40 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 17:27:10 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 17:27:11 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 17:27:11 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 17:27:11 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 17:27:11 INF] Hosting environment: Development 
+ [04-01-2026 17:27:11 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 17:27:11 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 17:27:12 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:27:12 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:27:12 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 17:27:12 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 17:27:12 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 393.3766ms 
+ [04-01-2026 17:27:12 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:27:12 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 758.6009ms 
+ [04-01-2026 17:27:12 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 17:27:12 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 17:27:12 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 17:27:12 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 34.2956ms 
+ [04-01-2026 17:27:12 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 17:27:12 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 12.4072ms 
+ [04-01-2026 17:27:12 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 17:44:35 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 17:44:35 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 17:44:35 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 17:44:35 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 17:44:35 INF] Hosting environment: Development 
+ [04-01-2026 17:44:35 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 17:44:38 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 17:44:38 INF] Cookies was not authenticated. Failure message: Ticket expired 
+ [04-01-2026 17:44:38 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:44:38 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:44:38 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 17:44:38 INF] Executing ViewResult, running view Login. 
+ [04-01-2026 17:44:39 INF] Executed ViewResult - view Login executed in 255.2745ms. 
+ [04-01-2026 17:44:39 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 726.8591ms 
+ [04-01-2026 17:44:39 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:44:39 INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 1086.7488ms 
+ [04-01-2026 17:44:39 INF] Request starting HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [04-01-2026 17:44:39 INF] Request starting HTTP/2 GET https://localhost:5001/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null 
+ [04-01-2026 17:44:39 INF] Request starting HTTP/2 GET https://localhost:5001/OrderManagementApp.styles.css?v=TVqito3xdptBxwtV3mSHijQCnv2iGpFhCMaW_vuwEUc - null null 
+ [04-01-2026 17:44:39 INF] Request starting HTTP/2 GET https://localhost:5001/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [04-01-2026 17:44:39 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 17:44:39 INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css' 
+ [04-01-2026 17:44:39 INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\css\site.css' 
+ [04-01-2026 17:44:39 INF] Sending file. Request path: '/OrderManagementApp.styles.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\obj\Debug\net10.0\scopedcss\bundle\OrderManagementApp.styles.css' 
+ [04-01-2026 17:44:39 INF] Sending file. Request path: '/js/site.js'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\js\site.js' 
+ [04-01-2026 17:44:39 INF] Request finished HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - 499 162720 text/css 47.2998ms 
+ [04-01-2026 17:44:39 INF] Request finished HTTP/2 GET https://localhost:5001/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 499 362 text/css 51.5407ms 
+ [04-01-2026 17:44:39 INF] Request finished HTTP/2 GET https://localhost:5001/OrderManagementApp.styles.css?v=TVqito3xdptBxwtV3mSHijQCnv2iGpFhCMaW_vuwEUc - 499 1109 text/css 54.5303ms 
+ [04-01-2026 17:44:39 INF] Request finished HTTP/2 GET https://localhost:5001/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 499 231 text/javascript 52.1946ms 
+ [04-01-2026 17:44:39 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 146.342ms 
+ [04-01-2026 17:44:39 INF] Request starting HTTP/2 GET https://localhost:5001/favicon.ico - null null 
+ [04-01-2026 17:44:39 INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\favicon.ico' 
+ [04-01-2026 17:44:39 INF] Request finished HTTP/2 GET https://localhost:5001/favicon.ico - 499 5430 image/x-icon 8.5915ms 
+ [04-01-2026 17:44:51 INF] Request starting HTTP/2 POST https://localhost:5001/ - application/x-www-form-urlencoded 251 
+ [04-01-2026 17:44:51 INF] Cookies was not authenticated. Failure message: Ticket expired 
+ [04-01-2026 17:44:51 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:44:51 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(OrderManagementApp.DTO.UserLoginDTO) on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:44:52 WRN] No store type was specified for the decimal property 'UnitPrice' on entity type 'OrderItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 17:44:52 WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 17:44:53 INF] Executed DbCommand (144ms) [Parameters=[@username='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[InsertedAt], [u].[Lastname], [u].[ModifiedAt], [u].[Password], [u].[UserRole], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [04-01-2026 17:44:53 INF] User: Giannis_1992 found and returned. 
+ [04-01-2026 17:44:53 INF] AuthenticationScheme: Cookies signed in. 
+ [04-01-2026 17:44:53 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 17:44:53 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 2406.751ms 
+ [04-01-2026 17:44:53 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:44:53 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 17:44:53 INF] Request finished HTTP/2 POST https://localhost:5001/ - 302 0 null 2471.6223ms 
+ [04-01-2026 17:44:53 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 17:44:53 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 17:44:53 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 29.3254ms 
+ [04-01-2026 17:44:53 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 17:44:53 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 9.8382ms 
+ [04-01-2026 17:44:53 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 17:45:27 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 17:45:27 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:45:27 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:45:27 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 17:45:27 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 8.2194ms 
+ [04-01-2026 17:45:27 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:45:27 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 24.577ms 
+ [04-01-2026 17:45:27 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 17:45:27 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 17:45:27 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 17:45:27 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 17:45:27 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 499 null null 13.6806ms 
+ [04-01-2026 17:45:27 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 6.516ms 
+ [04-01-2026 17:45:27 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 17:50:25 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 17:50:25 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 17:50:25 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 17:50:25 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 17:50:25 INF] Hosting environment: Development 
+ [04-01-2026 17:50:25 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 17:50:27 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 17:50:27 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:50:27 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:50:28 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 17:50:28 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 17:50:28 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 435.1768ms 
+ [04-01-2026 17:50:28 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:50:28 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 889.8118ms 
+ [04-01-2026 17:50:28 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 17:50:28 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 17:50:28 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 17:50:28 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 53.4507ms 
+ [04-01-2026 17:50:28 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 17:50:28 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 22.7042ms 
+ [04-01-2026 17:50:28 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 17:50:34 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 17:50:34 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:50:34 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:50:34 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 17:50:34 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 15.1123ms 
+ [04-01-2026 17:50:34 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:50:34 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 34.7327ms 
+ [04-01-2026 17:50:34 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 17:50:34 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 17:50:34 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 17:50:34 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 14.0733ms 
+ [04-01-2026 17:50:34 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 17:50:34 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 9.6532ms 
+ [04-01-2026 17:50:34 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 17:51:17 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 17:51:17 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 17:51:17 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 17:51:17 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 17:51:17 INF] Hosting environment: Development 
+ [04-01-2026 17:51:17 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 17:51:18 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 17:51:18 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:51:18 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:51:18 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 17:51:18 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 17:51:18 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 318.6391ms 
+ [04-01-2026 17:51:18 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:51:18 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 553.381ms 
+ [04-01-2026 17:51:18 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 17:51:18 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 17:51:18 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 17:51:19 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 36.7216ms 
+ [04-01-2026 17:51:19 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 17:51:19 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 14.026ms 
+ [04-01-2026 17:51:19 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 17:53:19 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 17:53:19 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 17:53:19 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 17:53:19 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 17:53:19 INF] Hosting environment: Development 
+ [04-01-2026 17:53:19 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 17:53:21 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 17:53:21 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:53:21 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 17:53:22 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 17:53:22 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 17:53:22 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 375.8ms 
+ [04-01-2026 17:53:22 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 17:53:22 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 767.6093ms 
+ [04-01-2026 17:53:22 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 17:53:22 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 17:53:22 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 17:53:22 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 39.4858ms 
+ [04-01-2026 17:53:22 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 17:53:22 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 12.653ms 
+ [04-01-2026 17:53:22 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 18:01:33 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 18:01:33 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 18:01:33 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 18:01:33 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 18:01:33 INF] Hosting environment: Development 
+ [04-01-2026 18:01:33 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 18:01:35 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 18:01:35 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 18:01:35 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 18:01:35 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 18:01:35 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 18:01:35 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 439.4955ms 
+ [04-01-2026 18:01:35 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 18:01:36 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 912.0716ms 
+ [04-01-2026 18:01:36 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 18:01:36 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 18:01:36 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 18:01:36 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 35.9223ms 
+ [04-01-2026 18:01:36 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 18:01:36 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 18.2897ms 
+ [04-01-2026 18:01:36 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 18:07:59 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 18:08:00 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 18:08:00 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 18:08:00 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 18:08:00 INF] Hosting environment: Development 
+ [04-01-2026 18:08:00 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 18:08:02 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 18:08:02 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 18:08:02 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 18:08:03 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 18:08:03 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 18:08:03 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 472.9948ms 
+ [04-01-2026 18:08:03 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 18:08:03 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 1217.5097ms 
+ [04-01-2026 18:08:03 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 18:08:03 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 18:08:03 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 18:08:03 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 94.9885ms 
+ [04-01-2026 18:08:03 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 18:08:03 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 16.5793ms 
+ [04-01-2026 18:08:03 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 19:30:26 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 19:30:26 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 19:30:26 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 19:30:26 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 19:30:26 INF] Hosting environment: Development 
+ [04-01-2026 19:30:26 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 19:30:27 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 19:30:27 INF] Cookies was not authenticated. Failure message: Ticket expired 
+ [04-01-2026 19:30:27 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:30:27 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 19:30:27 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 19:30:27 INF] Executing ViewResult, running view Login. 
+ [04-01-2026 19:30:28 INF] Executed ViewResult - view Login executed in 350.3602ms. 
+ [04-01-2026 19:30:28 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 793.4297ms 
+ [04-01-2026 19:30:28 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:30:28 INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 1078.1763ms 
+ [04-01-2026 19:30:28 INF] Request starting HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [04-01-2026 19:30:28 INF] Request starting HTTP/2 GET https://localhost:5001/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [04-01-2026 19:30:28 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 19:30:28 INF] Sending file. Request path: '/js/site.js'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\js\site.js' 
+ [04-01-2026 19:30:28 INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css' 
+ [04-01-2026 19:30:28 INF] Request finished HTTP/2 GET https://localhost:5001/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 499 231 text/javascript 178.4891ms 
+ [04-01-2026 19:30:28 INF] Request finished HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - 499 162720 text/css 198.6457ms 
+ [04-01-2026 19:30:30 INF] Request starting HTTP/2 GET https://localhost:5001/favicon.ico - null null 
+ [04-01-2026 19:30:30 INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\favicon.ico' 
+ [04-01-2026 19:30:30 INF] Request finished HTTP/2 GET https://localhost:5001/favicon.ico - 200 5430 image/x-icon 79.8474ms 
+ [04-01-2026 19:30:32 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 4026.0957ms 
+ [04-01-2026 19:30:41 INF] Request starting HTTP/2 POST https://localhost:5001/ - application/x-www-form-urlencoded 306 
+ [04-01-2026 19:30:41 INF] Cookies was not authenticated. Failure message: Ticket expired 
+ [04-01-2026 19:30:41 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:30:41 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(OrderManagementApp.DTO.UserLoginDTO) on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 19:30:41 WRN] No store type was specified for the decimal property 'UnitPrice' on entity type 'OrderItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 19:30:41 WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 19:30:42 INF] Executed DbCommand (123ms) [Parameters=[@username='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[InsertedAt], [u].[Lastname], [u].[ModifiedAt], [u].[Password], [u].[UserRole], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [04-01-2026 19:30:43 INF] User:  found and returned. 
+ [04-01-2026 19:30:43 INF] Executing ViewResult, running view Login. 
+ [04-01-2026 19:30:43 INF] Executed ViewResult - view Login executed in 9.5302ms. 
+ [04-01-2026 19:30:43 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 2358.4746ms 
+ [04-01-2026 19:30:43 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:30:43 INF] Request finished HTTP/2 POST https://localhost:5001/ - 200 null text/html; charset=utf-8 2431.8693ms 
+ [04-01-2026 19:30:43 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 19:30:43 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 25.0541ms 
+ [04-01-2026 19:30:43 INF] Request starting HTTP/2 GET https://localhost:5001/favicon.ico - null null 
+ [04-01-2026 19:30:43 INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\favicon.ico' 
+ [04-01-2026 19:30:43 INF] Request finished HTTP/2 GET https://localhost:5001/favicon.ico - 499 5430 image/x-icon 12.091ms 
+ [04-01-2026 19:30:58 INF] Request starting HTTP/2 POST https://localhost:5001/ - application/x-www-form-urlencoded 251 
+ [04-01-2026 19:30:58 INF] Cookies was not authenticated. Failure message: Ticket expired 
+ [04-01-2026 19:30:58 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:30:58 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(OrderManagementApp.DTO.UserLoginDTO) on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 19:30:58 INF] Executed DbCommand (15ms) [Parameters=[@username='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[InsertedAt], [u].[Lastname], [u].[ModifiedAt], [u].[Password], [u].[UserRole], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [04-01-2026 19:30:59 INF] User: Giannis_1992 found and returned. 
+ [04-01-2026 19:30:59 INF] AuthenticationScheme: Cookies signed in. 
+ [04-01-2026 19:30:59 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 19:30:59 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 460.4863ms 
+ [04-01-2026 19:30:59 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:30:59 INF] Request finished HTTP/2 POST https://localhost:5001/ - 302 0 null 489.9522ms 
+ [04-01-2026 19:30:59 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 19:30:59 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 19:30:59 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 19:30:59 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 27.4108ms 
+ [04-01-2026 19:30:59 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 19:30:59 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 11.1537ms 
+ [04-01-2026 19:30:59 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 19:46:35 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 19:46:35 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 19:46:35 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 19:46:35 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 19:46:35 INF] Hosting environment: Development 
+ [04-01-2026 19:46:35 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 19:46:36 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 19:46:36 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:46:36 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 19:46:36 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 19:46:36 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 19:46:36 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 345.6754ms 
+ [04-01-2026 19:46:37 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:46:37 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 860.7378ms 
+ [04-01-2026 19:46:37 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 19:46:37 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 19:46:37 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 19:46:37 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 48.2991ms 
+ [04-01-2026 19:46:37 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 19:46:37 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 14.2463ms 
+ [04-01-2026 19:46:37 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 19:46:40 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 19:46:40 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 9.7461ms 
+ [04-01-2026 19:46:40 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 19:48:33 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 19:48:33 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 12.7254ms 
+ [04-01-2026 19:48:33 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 19:48:50 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 19:48:50 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 19:48:50 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 19:48:50 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 19:48:50 INF] Hosting environment: Development 
+ [04-01-2026 19:48:50 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 19:48:51 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 19:48:51 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:48:52 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 19:48:52 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 19:48:52 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 19:48:52 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 311.5975ms 
+ [04-01-2026 19:48:52 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:48:52 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 590.9308ms 
+ [04-01-2026 19:48:52 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 19:48:52 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 19:48:52 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 19:48:52 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 33.9493ms 
+ [04-01-2026 19:48:52 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 19:48:52 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 13.6164ms 
+ [04-01-2026 19:48:52 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 19:49:36 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 19:49:36 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 19:49:36 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 19:49:36 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 19:49:36 INF] Hosting environment: Development 
+ [04-01-2026 19:49:36 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 19:49:37 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 19:49:37 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:49:37 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 19:49:37 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 19:49:37 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 19:49:37 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 277.1597ms 
+ [04-01-2026 19:49:37 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:49:37 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 504.4233ms 
+ [04-01-2026 19:49:37 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 19:49:37 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 19:49:37 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 19:49:37 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 37.9334ms 
+ [04-01-2026 19:49:37 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 19:49:37 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 14.3553ms 
+ [04-01-2026 19:49:37 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 19:49:57 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 19:49:57 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 19:49:57 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 19:49:57 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 19:49:57 INF] Hosting environment: Development 
+ [04-01-2026 19:49:57 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 19:49:58 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 19:49:58 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:49:58 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 19:49:58 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 19:49:58 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 19:49:59 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 286.7512ms 
+ [04-01-2026 19:49:59 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:49:59 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 499.1798ms 
+ [04-01-2026 19:49:59 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 19:49:59 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 19:49:59 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 19:49:59 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 28.1552ms 
+ [04-01-2026 19:49:59 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 19:49:59 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 12.1953ms 
+ [04-01-2026 19:49:59 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 19:50:10 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 19:50:10 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 19:50:10 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 19:50:11 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 19:50:11 INF] Hosting environment: Development 
+ [04-01-2026 19:50:11 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 19:50:11 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 19:50:11 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:50:11 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 19:50:12 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 19:50:12 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 19:50:12 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 265.6084ms 
+ [04-01-2026 19:50:12 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:50:12 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 477.4517ms 
+ [04-01-2026 19:50:12 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 19:50:12 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 19:50:12 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 19:50:12 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 28.8224ms 
+ [04-01-2026 19:50:12 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 19:50:12 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 12.4079ms 
+ [04-01-2026 19:50:12 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 19:51:24 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 19:51:24 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 19:51:24 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 19:51:24 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 19:51:24 INF] Hosting environment: Development 
+ [04-01-2026 19:51:24 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 19:51:25 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 19:51:25 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:51:25 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 19:51:25 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 19:51:25 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 19:51:25 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 256.2908ms 
+ [04-01-2026 19:51:25 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 19:51:25 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 464.0946ms 
+ [04-01-2026 19:51:25 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 19:51:25 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 19:51:25 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 19:51:25 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 26.2187ms 
+ [04-01-2026 19:51:25 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 19:51:25 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 11.9304ms 
+ [04-01-2026 19:51:25 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 20:02:10 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 20:02:11 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 20:02:11 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 20:02:11 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 20:02:11 INF] Hosting environment: Development 
+ [04-01-2026 20:02:11 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 20:02:11 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 20:02:12 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:02:12 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 20:02:12 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 20:02:12 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 20:02:12 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 389.1036ms 
+ [04-01-2026 20:02:12 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:02:12 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 724.2343ms 
+ [04-01-2026 20:02:12 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 20:02:12 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 20:02:12 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 20:02:12 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 40.6426ms 
+ [04-01-2026 20:02:12 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 20:02:12 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 17.6735ms 
+ [04-01-2026 20:02:12 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 20:04:50 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 20:04:50 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 20:04:50 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 20:04:50 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 20:04:50 INF] Hosting environment: Development 
+ [04-01-2026 20:04:50 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 20:04:51 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 20:04:51 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:04:51 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 20:04:52 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 20:04:52 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 20:04:52 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 558.5201ms 
+ [04-01-2026 20:04:52 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:04:52 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 848.709ms 
+ [04-01-2026 20:04:52 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 20:04:52 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 20:04:52 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 20:04:52 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 26.1608ms 
+ [04-01-2026 20:04:52 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 20:04:52 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 12.5309ms 
+ [04-01-2026 20:04:52 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 20:08:25 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 20:08:25 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 20:08:25 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 20:08:25 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 20:08:25 INF] Hosting environment: Development 
+ [04-01-2026 20:08:25 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 20:08:26 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 20:08:26 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:08:26 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 20:08:29 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 20:08:29 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 20:08:29 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 2449.3793ms 
+ [04-01-2026 20:08:29 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:08:29 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 2759.0219ms 
+ [04-01-2026 20:08:29 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 20:08:29 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 20:08:29 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 20:08:29 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 35.07ms 
+ [04-01-2026 20:08:29 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 20:08:29 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 22.1329ms 
+ [04-01-2026 20:08:29 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 20:14:40 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 20:14:40 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 20:14:40 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 20:14:40 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 20:14:40 INF] Hosting environment: Development 
+ [04-01-2026 20:14:40 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 20:14:41 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 20:14:41 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:14:42 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 20:14:42 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 20:14:42 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 20:14:42 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 301.7863ms 
+ [04-01-2026 20:14:42 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:14:42 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 651.0646ms 
+ [04-01-2026 20:14:42 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 20:14:42 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 20:14:42 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 20:14:42 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 59.9674ms 
+ [04-01-2026 20:14:42 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 20:14:42 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 23.3155ms 
+ [04-01-2026 20:14:42 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 20:54:29 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 20:54:29 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 20:54:29 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 20:54:29 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 20:54:29 INF] Hosting environment: Development 
+ [04-01-2026 20:54:29 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 20:54:30 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 20:54:30 INF] Cookies was not authenticated. Failure message: Ticket expired 
+ [04-01-2026 20:54:30 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:54:30 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 20:54:31 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 20:54:31 INF] Executing ViewResult, running view Login. 
+ [04-01-2026 20:54:31 INF] Executed ViewResult - view Login executed in 208.9385ms. 
+ [04-01-2026 20:54:31 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 670.7914ms 
+ [04-01-2026 20:54:31 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:54:31 INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 1028.0111ms 
+ [04-01-2026 20:54:31 INF] Request starting HTTP/2 GET https://localhost:5001/OrderManagementApp.styles.css?v=TVqito3xdptBxwtV3mSHijQCnv2iGpFhCMaW_vuwEUc - null null 
+ [04-01-2026 20:54:31 INF] Request starting HTTP/2 GET https://localhost:5001/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null 
+ [04-01-2026 20:54:31 INF] Request starting HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [04-01-2026 20:54:31 INF] Request starting HTTP/2 GET https://localhost:5001/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null 
+ [04-01-2026 20:54:31 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 20:54:31 INF] Sending file. Request path: '/OrderManagementApp.styles.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\obj\Debug\net10.0\scopedcss\bundle\OrderManagementApp.styles.css' 
+ [04-01-2026 20:54:31 INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\css\site.css' 
+ [04-01-2026 20:54:31 INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css' 
+ [04-01-2026 20:54:31 INF] Sending file. Request path: '/js/site.js'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\js\site.js' 
+ [04-01-2026 20:54:31 INF] Request finished HTTP/2 GET https://localhost:5001/OrderManagementApp.styles.css?v=TVqito3xdptBxwtV3mSHijQCnv2iGpFhCMaW_vuwEUc - 499 1109 text/css 71.4642ms 
+ [04-01-2026 20:54:31 INF] Request finished HTTP/2 GET https://localhost:5001/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 499 362 text/css 77.8387ms 
+ [04-01-2026 20:54:31 INF] Request finished HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - 499 162720 text/css 81.8599ms 
+ [04-01-2026 20:54:31 INF] Request finished HTTP/2 GET https://localhost:5001/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 499 231 text/javascript 84.4653ms 
+ [04-01-2026 20:54:31 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 170.6867ms 
+ [04-01-2026 20:54:51 INF] Request starting HTTP/2 POST https://localhost:5001/ - application/x-www-form-urlencoded 251 
+ [04-01-2026 20:54:51 INF] Cookies was not authenticated. Failure message: Ticket expired 
+ [04-01-2026 20:54:51 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:54:51 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(OrderManagementApp.DTO.UserLoginDTO) on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 20:54:51 WRN] No store type was specified for the decimal property 'UnitPrice' on entity type 'OrderItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 20:54:51 WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 20:54:53 INF] Executed DbCommand (127ms) [Parameters=[@username='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[InsertedAt], [u].[Lastname], [u].[ModifiedAt], [u].[Password], [u].[UserRole], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [04-01-2026 20:54:53 INF] User: Giannis_1992 found and returned. 
+ [04-01-2026 20:54:53 INF] AuthenticationScheme: Cookies signed in. 
+ [04-01-2026 20:54:53 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 20:54:53 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 2204.3753ms 
+ [04-01-2026 20:54:53 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:54:53 INF] Request finished HTTP/2 POST https://localhost:5001/ - 302 0 null 2258.4045ms 
+ [04-01-2026 20:54:53 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 20:54:53 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 20:54:53 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 20:54:53 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 30.1271ms 
+ [04-01-2026 20:54:53 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 20:54:53 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 8.9967ms 
+ [04-01-2026 20:54:53 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 20:55:03 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 20:55:03 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:55:03 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 20:55:03 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 20:55:03 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 13.2819ms 
+ [04-01-2026 20:55:03 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 20:55:03 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 32.234ms 
+ [04-01-2026 21:13:15 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 21:13:15 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 21:13:15 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 21:13:15 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 21:13:15 INF] Hosting environment: Development 
+ [04-01-2026 21:13:15 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 21:13:16 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 21:13:16 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:13:16 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 21:13:17 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 21:13:17 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 21:13:17 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 312.1261ms 
+ [04-01-2026 21:13:17 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:13:17 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 616.8209ms 
+ [04-01-2026 21:13:17 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 21:13:17 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 21:13:17 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 21:13:17 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 35.6703ms 
+ [04-01-2026 21:13:17 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 21:13:17 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 18.5262ms 
+ [04-01-2026 21:13:17 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 21:14:04 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 21:14:05 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 21:14:05 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 21:14:05 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 21:14:05 INF] Hosting environment: Development 
+ [04-01-2026 21:14:05 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 21:14:06 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 21:14:06 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:14:06 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 21:14:06 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 21:14:07 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 21:14:07 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 748.7663ms 
+ [04-01-2026 21:14:07 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:14:07 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 1187.3482ms 
+ [04-01-2026 21:14:07 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 21:14:07 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 21:14:07 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 21:14:07 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 68.1995ms 
+ [04-01-2026 21:14:07 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 21:14:07 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 12.8772ms 
+ [04-01-2026 21:14:07 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 21:14:49 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 21:14:49 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 21:14:49 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 21:14:49 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 21:14:49 INF] Hosting environment: Development 
+ [04-01-2026 21:14:49 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 21:14:50 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 21:14:50 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:14:50 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 21:14:50 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 21:14:50 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 21:14:50 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 231.0989ms 
+ [04-01-2026 21:14:50 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:14:50 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 472.864ms 
+ [04-01-2026 21:14:50 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 21:14:50 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 21:14:50 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 21:14:50 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 36.692ms 
+ [04-01-2026 21:14:50 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 21:14:50 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 16.9516ms 
+ [04-01-2026 21:14:50 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 21:16:15 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 21:16:16 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 21:16:16 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 21:16:16 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 21:16:16 INF] Hosting environment: Development 
+ [04-01-2026 21:16:16 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 21:16:16 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 21:16:17 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:16:17 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 21:16:17 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 21:16:17 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 21:16:17 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 300.5119ms 
+ [04-01-2026 21:16:17 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:16:17 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 544.4878ms 
+ [04-01-2026 21:16:17 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 21:16:17 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 21:16:17 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 21:16:17 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 36.3013ms 
+ [04-01-2026 21:16:17 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 21:16:17 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 10.8092ms 
+ [04-01-2026 21:16:17 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 21:49:54 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 21:49:55 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 21:49:55 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 21:49:55 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 21:49:55 INF] Hosting environment: Development 
+ [04-01-2026 21:49:55 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 21:49:56 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 21:49:56 INF] Cookies was not authenticated. Failure message: Ticket expired 
+ [04-01-2026 21:49:56 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:49:56 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 21:49:56 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 21:49:56 INF] Executing ViewResult, running view Login. 
+ [04-01-2026 21:49:57 INF] Executed ViewResult - view Login executed in 223.6835ms. 
+ [04-01-2026 21:49:57 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 593.3763ms 
+ [04-01-2026 21:49:57 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:49:57 INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 894.1914ms 
+ [04-01-2026 21:49:57 INF] Request starting HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [04-01-2026 21:49:57 INF] Request starting HTTP/2 GET https://localhost:5001/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null 
+ [04-01-2026 21:49:57 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 21:49:57 INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css' 
+ [04-01-2026 21:49:57 INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\css\site.css' 
+ [04-01-2026 21:49:57 INF] Request finished HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - 499 162720 text/css 58.2488ms 
+ [04-01-2026 21:49:57 INF] Request finished HTTP/2 GET https://localhost:5001/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 499 362 text/css 61.6968ms 
+ [04-01-2026 21:49:57 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 103.884ms 
+ [04-01-2026 21:50:22 INF] Request starting HTTP/2 POST https://localhost:5001/ - application/x-www-form-urlencoded 251 
+ [04-01-2026 21:50:22 INF] Cookies was not authenticated. Failure message: Ticket expired 
+ [04-01-2026 21:50:22 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:50:22 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(OrderManagementApp.DTO.UserLoginDTO) on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 21:50:22 WRN] No store type was specified for the decimal property 'UnitPrice' on entity type 'OrderItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 21:50:22 WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 21:50:23 INF] Executed DbCommand (181ms) [Parameters=[@username='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[InsertedAt], [u].[Lastname], [u].[ModifiedAt], [u].[Password], [u].[UserRole], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [04-01-2026 21:50:24 INF] User: Giannis_1992 found and returned. 
+ [04-01-2026 21:50:24 INF] AuthenticationScheme: Cookies signed in. 
+ [04-01-2026 21:50:24 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 21:50:24 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 2373.4278ms 
+ [04-01-2026 21:50:24 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:50:24 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 21:50:24 INF] Request finished HTTP/2 POST https://localhost:5001/ - 302 0 null 2435.0648ms 
+ [04-01-2026 21:50:24 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 21:50:24 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 21:50:24 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 29.14ms 
+ [04-01-2026 21:50:24 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 21:50:24 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 9.3573ms 
+ [04-01-2026 21:50:24 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 21:50:28 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 21:50:29 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:50:29 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 21:50:29 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 21:50:29 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 9.3157ms 
+ [04-01-2026 21:50:29 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:50:29 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 27.6499ms 
+ [04-01-2026 21:52:14 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 21:52:14 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 21:52:14 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 21:52:14 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 21:52:14 INF] Hosting environment: Development 
+ [04-01-2026 21:52:14 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 21:52:15 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 21:52:15 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:52:15 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 21:52:16 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 21:52:16 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 21:52:16 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 294.6486ms 
+ [04-01-2026 21:52:16 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:52:16 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 547.316ms 
+ [04-01-2026 21:52:16 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 21:52:16 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 21:52:16 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 21:52:16 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 25.8458ms 
+ [04-01-2026 21:52:16 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 21:52:16 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 8.511ms 
+ [04-01-2026 21:52:16 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 21:52:39 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 21:52:39 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:52:39 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 21:52:39 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 21:52:39 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 19.8356ms 
+ [04-01-2026 21:52:39 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:52:39 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 54.0624ms 
+ [04-01-2026 21:52:39 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 21:52:39 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 21:52:39 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 21:52:39 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 30.7872ms 
+ [04-01-2026 21:52:39 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 21:52:39 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 12.3272ms 
+ [04-01-2026 21:52:39 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 21:53:23 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 21:53:23 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 21:53:23 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 21:53:23 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 21:53:23 INF] Hosting environment: Development 
+ [04-01-2026 21:53:23 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 21:53:26 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 21:53:26 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:53:26 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 21:53:26 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 21:53:26 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 21:53:26 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 247.4923ms 
+ [04-01-2026 21:53:27 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 21:53:27 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 464.7245ms 
+ [04-01-2026 21:53:27 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 21:53:27 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 21:53:27 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 21:53:27 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 35.3876ms 
+ [04-01-2026 21:53:27 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 21:53:27 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 10.526ms 
+ [04-01-2026 21:53:27 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 22:02:47 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 22:02:47 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 22:02:47 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 22:02:47 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 22:02:47 INF] Hosting environment: Development 
+ [04-01-2026 22:02:47 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 22:02:49 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 22:02:49 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 22:02:49 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 22:02:51 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 22:02:51 INF] Executing RedirectResult, redirecting to /User/Index. 
+ [04-01-2026 22:02:51 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 1577.9355ms 
+ [04-01-2026 22:02:51 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 22:02:51 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 2052.5234ms 
+ [04-01-2026 22:02:51 INF] Request starting HTTP/2 GET https://localhost:5001/User/Index - null null 
+ [04-01-2026 22:02:51 INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin) 
+ [04-01-2026 22:02:51 INF] AuthenticationScheme: Cookies was forbidden. 
+ [04-01-2026 22:02:51 INF] Request finished HTTP/2 GET https://localhost:5001/User/Index - 302 0 null 24.4972ms 
+ [04-01-2026 22:02:51 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
+ [04-01-2026 22:02:51 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 103.7283ms 
+ [04-01-2026 22:02:51 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
+ [04-01-2026 22:16:32 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [04-01-2026 22:16:32 INF] Now listening on: https://localhost:5001 
+ [04-01-2026 22:16:32 INF] Now listening on: http://localhost:5241 
+ [04-01-2026 22:16:32 INF] Application started. Press Ctrl+C to shut down. 
+ [04-01-2026 22:16:32 INF] Hosting environment: Development 
+ [04-01-2026 22:16:32 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [04-01-2026 22:16:33 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [04-01-2026 22:16:33 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 22:16:33 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [04-01-2026 22:16:34 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [04-01-2026 22:16:34 INF] Executing RedirectResult, redirecting to /Home/Index. 
+ [04-01-2026 22:16:34 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 511.6668ms 
+ [04-01-2026 22:16:34 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [04-01-2026 22:16:34 INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 962.4926ms 
+ [04-01-2026 22:16:34 INF] Request starting HTTP/2 GET https://localhost:5001/Home/Index - null null 
+ [04-01-2026 22:16:34 INF] Executing endpoint 'OrderManagementApp.Controllers.HomeController.Index (OrderManagementApp)' 
+ [04-01-2026 22:16:34 INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller OrderManagementApp.Controllers.HomeController (OrderManagementApp). 
+ [04-01-2026 22:16:34 INF] Executing ViewResult, running view Index. 
+ [04-01-2026 22:16:34 INF] Executed ViewResult - view Index executed in 273.9055ms. 
+ [04-01-2026 22:16:34 INF] Executed action OrderManagementApp.Controllers.HomeController.Index (OrderManagementApp) in 286.772ms 
+ [04-01-2026 22:16:34 INF] Executed endpoint 'OrderManagementApp.Controllers.HomeController.Index (OrderManagementApp)' 
+ [04-01-2026 22:16:34 INF] Request finished HTTP/2 GET https://localhost:5001/Home/Index - 200 null text/html; charset=utf-8 389.9863ms 
+ [04-01-2026 22:16:35 INF] Request starting HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - null null 
+ [04-01-2026 22:16:35 INF] Request starting HTTP/2 GET https://localhost:5001/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null 
+ [04-01-2026 22:16:35 INF] Request starting HTTP/2 GET https://localhost:5001/OrderManagementApp.styles.css?v=TVqito3xdptBxwtV3mSHijQCnv2iGpFhCMaW_vuwEUc - null null 
+ [04-01-2026 22:16:35 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 22:16:35 INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css' 
+ [04-01-2026 22:16:35 INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\css\site.css' 
+ [04-01-2026 22:16:35 INF] Sending file. Request path: '/OrderManagementApp.styles.css'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\obj\Debug\net10.0\scopedcss\bundle\OrderManagementApp.styles.css' 
+ [04-01-2026 22:16:35 INF] Request finished HTTP/2 GET https://localhost:5001/lib/bootstrap/dist/css/bootstrap.min.css - 499 162720 text/css 116.2428ms 
+ [04-01-2026 22:16:35 INF] Request finished HTTP/2 GET https://localhost:5001/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 499 362 text/css 176.7704ms 
+ [04-01-2026 22:16:35 INF] Request finished HTTP/2 GET https://localhost:5001/OrderManagementApp.styles.css?v=TVqito3xdptBxwtV3mSHijQCnv2iGpFhCMaW_vuwEUc - 499 1109 text/css 186.1427ms 
+ [04-01-2026 22:16:35 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 456.953ms 
+ [04-01-2026 22:16:46 INF] Request starting HTTP/2 GET https://localhost:5001/Order/Create - null null 
+ [04-01-2026 22:16:46 INF] Executing endpoint 'OrderManagementApp.Controllers.OrderController.Create (OrderManagementApp)' 
+ [04-01-2026 22:16:46 INF] Route matched with {action = "Create", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create() on controller OrderManagementApp.Controllers.OrderController (OrderManagementApp). 
+ [04-01-2026 22:16:47 WRN] No store type was specified for the decimal property 'UnitPrice' on entity type 'OrderItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 22:16:47 WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [04-01-2026 22:16:50 INF] Executed DbCommand (2,032ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [i].[Id], [i].[InsertedAt], [i].[ModifiedAt], [i].[ProductId], [i].[Stock], [p].[Id], [p].[Description], [p].[InsertedAt], [p].[ModifiedAt], [p].[Price]
+FROM [Inventories] AS [i]
+INNER JOIN [Products] AS [p] ON [i].[ProductId] = [p].[Id]
+WHERE [i].[Stock] > 0 
+ [04-01-2026 22:16:50 INF] Executing ViewResult, running view Create. 
+ [04-01-2026 22:16:50 INF] Executed ViewResult - view Create executed in 69.3774ms. 
+ [04-01-2026 22:16:50 INF] Executed action OrderManagementApp.Controllers.OrderController.Create (OrderManagementApp) in 4223.4306ms 
+ [04-01-2026 22:16:50 INF] Executed endpoint 'OrderManagementApp.Controllers.OrderController.Create (OrderManagementApp)' 
+ [04-01-2026 22:16:50 INF] Request finished HTTP/2 GET https://localhost:5001/Order/Create - 200 null text/html; charset=utf-8 4439.7315ms 
+ [04-01-2026 22:16:50 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [04-01-2026 22:16:50 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 18.6186ms 
+ [04-01-2026 22:16:50 INF] Request starting HTTP/2 GET https://localhost:5001/favicon.ico - null null 
+ [04-01-2026 22:16:50 INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp\wwwroot\favicon.ico' 
+ [04-01-2026 22:16:50 INF] Request finished HTTP/2 GET https://localhost:5001/favicon.ico - 499 5430 image/x-icon 10.6126ms 
+ 

@@ -1,0 +1,68 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="row g-4">
+
+    
+    <div class="col-md-6 col-lg-3">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="text-muted small">Total Orders</span>
+                    <span class="fs-4">📦</span>
+                </div>
+                <h3 class="fw-bold mb-0">
+                    @ViewBag.TotalOrders
+                </h3>
+            </div>
+        </div>
+    </div>
+
+   
+    <div class="col-md-6 col-lg-3">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="text-muted small">Customers</span>
+                    <span class="fs-4">👥</span>
+                </div>
+                <h3 class="fw-bold mb-0">
+                    @ViewBag.TotalCustomers
+                </h3>
+            </div>
+        </div>
+    </div>
+
+   
+    <div class="col-md-6 col-lg-3">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="text-muted small">Staff Members</span>
+                    <span class="fs-4">🧑‍💼</span>
+                </div>
+                <h3 class="fw-bold mb-0">
+                    @ViewBag.TotalStaff
+                </h3>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="col-md-6 col-lg-3">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="text-muted small">Total Revenue</span>
+                    <span class="fs-4">💰</span>
+                </div>
+                <h3 class="fw-bold mb-0">
+                    $ @ViewBag.TotalRevenue.ToString("N2")
+                </h3>
+            </div>
+        </div>
+    </div>
+
+</div>
+

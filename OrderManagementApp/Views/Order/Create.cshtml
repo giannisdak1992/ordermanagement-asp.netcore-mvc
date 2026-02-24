@@ -1,0 +1,150 @@
+﻿@model OrderManagementApp.DTO.OrderCreateDTO
+
+@{
+    ViewData["Title"] = "Create Order";
+    var products = ViewBag.AvailableProducts as List<OrderManagementApp.DTO.ProductSelectDTO>;
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+
+        <div class="card shadow-sm border-0">
+            <div class="card-body p-4">
+
+                <h3 class="fw-bold mb-1">Create New Order</h3>
+                <p class="text-muted mb-4">
+                    Select products and quantities to place a new order
+                </p>
+
+                <form asp-action="Create" method="post">
+
+                    <div id="order-items-container">
+
+                        <div class="order-item-row border rounded p-3 mb-3 bg-light">
+
+                            <div class="row g-2 align-items-end">
+
+                                <div class="col-md-7">
+                                    <label class="form-label small fw-semibold">
+                                        Product
+                                    </label>
+                                    <select name="Items[0].ProductId" class="form-select">
+                                        <option value="">-- Select Product --</option>
+                                        @foreach (var product in products)
+                                        {
+                                            <option value="@product.ProductId">
+                                                @product.Description (€@product.Price) • Stock: @product.AvailableStock
+                                            </option>
+                                        }
+                                    </select>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <label class="form-label small fw-semibold">
+                                        Quantity
+                                    </label>
+                                    <input type="number"
+                                           name="Items[0].Quantity"
+                                           class="form-control"
+                                           min="1"
+                                           value="1" />
+                                </div>
+
+                                <div class="col-md-2 d-grid">
+                                    <button type="button"
+                                            class="btn btn-outline-danger remove-item">
+                                        Remove
+                                    </button>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+
+                        <button type="button"
+                                id="add-item"
+                                class="btn btn-outline-secondary">
+                            + Add Product
+                        </button>
+
+                        <button type="submit"
+                                id="place-order-btn"
+                                class="btn btn-primary btn-lg">
+                            Place Order
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+@section Scripts {
+    <script>
+        let itemIndex = 1;
+
+        const container = document.getElementById("order-items-container");
+        const addButton = document.getElementById("add-item");
+        const submitButton = document.getElementById("place-order-btn");
+
+        addButton.addEventListener("click", addItem);
+        container.addEventListener("change", validateForm);
+        container.addEventListener("click", handleRemove);
+
+        validateForm(); // initial state
+
+        function addItem() {
+            const template = container.querySelector(".order-item-row");
+            const newRow = template.cloneNode(true);
+
+            const select = newRow.querySelector("select");
+            const input = newRow.querySelector("input");
+
+            select.name = `Items[${itemIndex}].ProductId`;
+            select.value = "";
+
+            input.name = `Items[${itemIndex}].Quantity`;
+            input.value = 1;
+
+            container.appendChild(newRow);
+            itemIndex++;
+
+            validateForm();
+        }
+
+        function handleRemove(e) {
+            if (!e.target.classList.contains("remove-item")) return;
+
+            const rows = container.querySelectorAll(".order-item-row");
+
+            if (rows.length === 1) {
+                alert("An order must contain at least one product.");
+                return;
+            }
+
+            e.target.closest(".order-item-row").remove();
+            validateForm();
+        }
+
+        function validateForm() {
+            const selects = container.querySelectorAll("select");
+
+            let allValid = true;
+
+            selects.forEach(select => {
+                if (!select.value) {
+                    allValid = false;
+                }
+            });
+
+            submitButton.disabled = !allValid;
+        }
+    </script>
+}

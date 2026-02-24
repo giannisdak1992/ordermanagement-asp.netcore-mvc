@@ -1,0 +1,70 @@
+﻿@model List<OrderManagementApp.Data.Order>
+
+@{
+    ViewData["Title"] = "My Orders";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-10">
+
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h3 class="fw-bold mb-0">My Orders</h3>
+                    <span class="text-muted small">
+                        Total: @Model.Count order(s)
+                    </span>
+                </div>
+
+                @if (!Model.Any())
+                {
+                    <div class="alert alert-info text-center">
+                        You have no orders yet.
+                    </div>
+                }
+                else
+                {
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>#</th>
+                                    <th>Date</th>
+                                    <th class="text-center">Items</th>
+                                    <th class="text-end">Amount</th>
+                                    <th class="text-end">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var order in Model)
+                                {
+                                    var totalItems = order.OrderItems.Count;
+                                    var totalAmount = order.OrderItems.Sum(i => i.LineTotal);
+
+                                    <tr>
+                                        <td class="fw-semibold">#@order.Id</td>
+                                        <td>@order.OrderDate.ToString("dd MMM yyyy, HH:mm")</td>
+                                        <td class="text-center">
+                                            <span class="badge bg-secondary">@totalItems</span>
+                                        </td>
+                                        <td class="text-end fw-semibold">
+                                            @totalAmount.ToString("C")
+                                        </td>
+                                        <td class="text-end">
+                                            <a asp-action="Details" asp-route-orderId="@order.Id"
+                                               class="btn btn-sm btn-outline-primary">
+                                                View
+                                            </a>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+            </div>
+        </div>
+
+    </div>
+</div>

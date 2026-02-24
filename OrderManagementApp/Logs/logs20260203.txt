@@ -1,0 +1,72 @@
+[03-02-2026 00:11:04 INF] Request starting HTTP/2 GET https://localhost:5001/User/LogOut? - null null 
+ [03-02-2026 00:11:04 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.LogOut (OrderManagementApp)' 
+ [03-02-2026 00:11:04 INF] Route matched with {action = "LogOut", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LogOut() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [03-02-2026 00:11:05 INF] AuthenticationScheme: Cookies signed out. 
+ [03-02-2026 00:11:05 INF] Executing RedirectResult, redirecting to /. 
+ [03-02-2026 00:11:05 INF] Executed action OrderManagementApp.Controllers.UserController.LogOut (OrderManagementApp) in 489.4573ms 
+ [03-02-2026 00:11:05 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.LogOut (OrderManagementApp)' 
+ [03-02-2026 00:11:05 INF] Request finished HTTP/2 GET https://localhost:5001/User/LogOut? - 302 0 null 1361.9226ms 
+ [03-02-2026 00:11:05 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [03-02-2026 00:11:05 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [03-02-2026 00:11:05 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [03-02-2026 00:11:05 INF] Executing ViewResult, running view Login. 
+ [03-02-2026 00:11:05 INF] Executed ViewResult - view Login executed in 144.3536ms. 
+ [03-02-2026 00:11:05 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 165.0389ms 
+ [03-02-2026 00:11:05 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [03-02-2026 00:11:05 INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 419.7496ms 
+ [03-02-2026 00:11:06 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [03-02-2026 00:11:06 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 120.0586ms 
+ [03-02-2026 00:16:09 INF] User profile is available. Using 'C:\Users\osfp_\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+ [03-02-2026 00:16:11 INF] Now listening on: https://localhost:5001 
+ [03-02-2026 00:16:11 INF] Now listening on: http://localhost:5241 
+ [03-02-2026 00:16:12 INF] Application started. Press Ctrl+C to shut down. 
+ [03-02-2026 00:16:12 INF] Hosting environment: Development 
+ [03-02-2026 00:16:12 INF] Content root path: C:\Users\osfp_\source\repos\OrderManagementMvc\OrderManagementApp 
+ [03-02-2026 00:16:13 INF] Request starting HTTP/2 GET https://localhost:5001/ - null null 
+ [03-02-2026 00:16:13 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [03-02-2026 00:16:14 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [03-02-2026 00:16:14 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license. 
+ [03-02-2026 00:16:14 INF] Executing ViewResult, running view Login. 
+ [03-02-2026 00:16:15 INF] Executed ViewResult - view Login executed in 442.5499ms. 
+ [03-02-2026 00:16:15 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 1367.7514ms 
+ [03-02-2026 00:16:15 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [03-02-2026 00:16:15 INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 2008.1655ms 
+ [03-02-2026 00:16:15 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [03-02-2026 00:16:15 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 146.1424ms 
+ [03-02-2026 00:16:33 INF] Request starting HTTP/2 POST https://localhost:5001/ - application/x-www-form-urlencoded 246 
+ [03-02-2026 00:16:33 INF] Executing endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [03-02-2026 00:16:33 INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(OrderManagementApp.DTO.UserLoginDTO) on controller OrderManagementApp.Controllers.UserController (OrderManagementApp). 
+ [03-02-2026 00:16:35 WRN] No store type was specified for the decimal property 'UnitPrice' on entity type 'OrderItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [03-02-2026 00:16:35 WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. 
+ [03-02-2026 00:16:36 INF] Executed DbCommand (245ms) [Parameters=[@username='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Firstname], [u].[InsertedAt], [u].[Lastname], [u].[ModifiedAt], [u].[Password], [u].[UserRole], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @username OR [u].[Email] = @username 
+ [03-02-2026 00:16:37 INF] User: Yiannis_1992 found and returned. 
+ [03-02-2026 00:16:37 INF] AuthenticationScheme: Cookies signed in. 
+ [03-02-2026 00:16:37 INF] Executing RedirectResult, redirecting to /Order/MyAssignedOrders. 
+ [03-02-2026 00:16:37 INF] Executed action OrderManagementApp.Controllers.UserController.Login (OrderManagementApp) in 4028.1295ms 
+ [03-02-2026 00:16:37 INF] Executed endpoint 'OrderManagementApp.Controllers.UserController.Login (OrderManagementApp)' 
+ [03-02-2026 00:16:37 INF] Request starting HTTP/2 GET https://localhost:5001/Order/MyAssignedOrders - null null 
+ [03-02-2026 00:16:37 INF] Request finished HTTP/2 POST https://localhost:5001/ - 302 0 null 4137.6756ms 
+ [03-02-2026 00:16:37 INF] Executing endpoint 'OrderManagementApp.Controllers.OrderController.MyAssignedOrders (OrderManagementApp)' 
+ [03-02-2026 00:16:37 INF] Route matched with {action = "MyAssignedOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MyAssignedOrders() on controller OrderManagementApp.Controllers.OrderController (OrderManagementApp). 
+ [03-02-2026 00:16:38 INF] Executed DbCommand (103ms) [Parameters=[@staffId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [o].[Id], [o].[CustomerId], [o].[InsertedAt], [o].[ModifiedAt], [o].[OrderDate], [o].[StaffId], [c].[Id], [c].[Address], [c].[Afm], [c].[City], [c].[InsertedAt], [c].[ModifiedAt], [c].[PhoneNumber], [c].[UserId], [s].[Id], [s].[InsertedAt], [s].[ModifiedAt], [s].[OrderId], [s].[ProductId], [s].[Quantity], [s].[UnitPrice], [s].[Id0], [s].[Description], [s].[InsertedAt0], [s].[ModifiedAt0], [s].[Price]
+FROM [Orders] AS [o]
+INNER JOIN [Customers] AS [c] ON [o].[CustomerId] = [c].[Id]
+LEFT JOIN (
+    SELECT [o0].[Id], [o0].[InsertedAt], [o0].[ModifiedAt], [o0].[OrderId], [o0].[ProductId], [o0].[Quantity], [o0].[UnitPrice], [p].[Id] AS [Id0], [p].[Description], [p].[InsertedAt] AS [InsertedAt0], [p].[ModifiedAt] AS [ModifiedAt0], [p].[Price]
+    FROM [OrderItems] AS [o0]
+    INNER JOIN [Products] AS [p] ON [o0].[ProductId] = [p].[Id]
+) AS [s] ON [o].[Id] = [s].[OrderId]
+WHERE [o].[StaffId] = @staffId
+ORDER BY [o].[OrderDate] DESC, [o].[Id], [c].[Id], [s].[Id] 
+ [03-02-2026 00:16:38 INF] Executing ViewResult, running view MyAssignedOrders. 
+ [03-02-2026 00:16:38 INF] Executed ViewResult - view MyAssignedOrders executed in 27.4628ms. 
+ [03-02-2026 00:16:38 INF] Executed action OrderManagementApp.Controllers.OrderController.MyAssignedOrders (OrderManagementApp) in 578.669ms 
+ [03-02-2026 00:16:38 INF] Executed endpoint 'OrderManagementApp.Controllers.OrderController.MyAssignedOrders (OrderManagementApp)' 
+ [03-02-2026 00:16:38 INF] Request finished HTTP/2 GET https://localhost:5001/Order/MyAssignedOrders - 200 null text/html; charset=utf-8 651.6667ms 
+ [03-02-2026 00:16:38 INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null 
+ [03-02-2026 00:16:38 INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.0695ms 
+ 
