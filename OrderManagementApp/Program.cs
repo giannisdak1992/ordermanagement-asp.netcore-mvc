@@ -15,6 +15,10 @@ namespace OrderManagementApp
             var builder = WebApplication.CreateBuilder(args);
 
             var connString = builder.Configuration.GetConnectionString("DefaultConnection");
+            if (string.IsNullOrWhiteSpace(connString))
+            {
+                throw new InvalidOperationException("Connection string 'DefaultConnection' is not configured.");
+            }
             builder.Services.AddDbContext<OrderManagementAppDbContext>(options => options.UseSqlServer(connString));
 
             builder.Services.AddRepositories();

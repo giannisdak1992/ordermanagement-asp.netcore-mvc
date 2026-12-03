@@ -1,5 +1,0 @@
-[24-12-2025 10:01:55 INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - null null 
- [24-12-2025 10:01:55 INF] Cookies was not authenticated. Failure message: Ticket expired 
- [24-12-2025 10:01:56 INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FUser%2FIndex - 404 0 null 620.1859ms 
- [24-12-2025 10:01:56 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Account/AccessDenied, Response status code: 404 
- 
