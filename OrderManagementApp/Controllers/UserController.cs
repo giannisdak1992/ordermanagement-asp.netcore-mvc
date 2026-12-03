@@ -46,10 +46,8 @@ namespace OrderManagementApp.Controllers
             // if already logged in then redirecting
             if (User.Identity!.IsAuthenticated)
             {
-                if (User.IsInRole("Admin"))
-                    return RedirectToAction("Dashboard", "Admin");
-
-                return RedirectToAction("Index", "Home");
+               
+                return RedirectToAction("Index", "User");
             }
 
             return View();

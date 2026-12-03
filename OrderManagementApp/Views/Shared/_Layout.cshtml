@@ -17,15 +17,15 @@
             <div class="container">
 
                 <!-- Brand -->
-                @if (User.IsInRole("Admin"))
+                @if (User.Identity != null && User.Identity.IsAuthenticated)
                 {
-                    <a class="navbar-brand fw-bold" asp-controller="Admin" asp-action="Dashboard">
+                    <a class="navbar-brand fw-bold" asp-controller="User" asp-action="Index">
                         📦 OrderManagement
                     </a>
                 }
-                else if (User.IsInRole("Customer"))
+                else 
                 {
-                    <a class="navbar-brand fw-bold" asp-controller="Home" asp-action="Index">
+                    <a class="navbar-brand fw-bold" asp-controller="User" asp-action="Login">
                         📦 OrderManagement
                     </a>
                 }
