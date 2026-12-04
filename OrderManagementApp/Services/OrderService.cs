@@ -27,9 +27,12 @@ namespace OrderManagementApp.Services
             // an order must contain at least one item
             if (dto.Items == null || !dto.Items.Any())
                 throw new EntityNotFoundException("Order","Order must contain at least one item");
+            var customer = await _unitOfWork.CustomerRepository.GetByUserIdAsync(userId);
+            if (customer == null)
+                throw new EntityNotFoundException("Customer", $"No customer profile matches with user {userId}");
             var order = new Order
             {
-                CustomerId = userId,
+                CustomerId = customer.Id,
                 OrderDate = DateTime.UtcNow,
                 OrderItems = new List<OrderItem>()
             };
@@ -93,7 +96,10 @@ namespace OrderManagementApp.Services
         {
             try
             {
-                var orders = await _unitOfWork.CustomerRepository.GetCustomerOrdersAsync(userId);
+                var customer = await _unitOfWork.CustomerRepository.GetByUserIdAsync(userId);
+                if (customer == null)
+                    return new List<Order>();
+                var orders = await _unitOfWork.CustomerRepository.GetCustomerOrdersAsync(customer.Id);
                 if (orders == null)
                 {
                     throw new EntityNotFoundException("Customer's Orders", $"Customer with ID {userId} have 0 orders");

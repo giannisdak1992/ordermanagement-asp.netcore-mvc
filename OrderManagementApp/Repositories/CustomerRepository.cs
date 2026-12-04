@@ -20,6 +20,12 @@ namespace OrderManagementApp.Repositories
                 .FirstOrDefaultAsync();
         }
 
+        public async Task<Customer?> GetByUserIdAsync(int userId)
+        {
+            return await _context.Customers
+                .FirstOrDefaultAsync(c => c.UserId == userId);
+        }
+
         public async Task<Customer?> GetByPhoneNumberAsync(string? phoneNumber)
         {
            return await _context.Customers
