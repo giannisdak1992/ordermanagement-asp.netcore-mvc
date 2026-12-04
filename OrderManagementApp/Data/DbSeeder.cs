@@ -48,6 +48,17 @@ namespace OrderManagementApp.Data
                 return;
             }
 
+            // a user with the same username or email may already exist with another role
+            // (e.g. registered as a customer); don't crash on the unique index, just warn
+            if (await context.Users.AnyAsync(u => u.Username == username || u.Email == email))
+            {
+                logger.LogWarning(
+                    "Cannot seed admin: a user with username '{Username}' or email '{Email}' already exists. " +
+                    "Choose different SeedAdmin credentials or change that user's role to Admin.",
+                    username, email);
+                return;
+            }
+
             context.Users.Add(new User
             {
                 Username = username,
