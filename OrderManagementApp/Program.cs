@@ -49,6 +49,12 @@ namespace OrderManagementApp
             });
             var app = builder.Build();
 
+            // Seed initial data (admin, user,sample products) in Development
+            if (app.Environment.IsDevelopment())
+            {
+                DbSeeder.SeedAsync(app.Services).GetAwaiter().GetResult();
+            }
+
             // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
             {
