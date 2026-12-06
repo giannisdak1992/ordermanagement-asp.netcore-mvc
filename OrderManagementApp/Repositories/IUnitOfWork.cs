@@ -1,4 +1,6 @@
-﻿namespace OrderManagementApp.Repositories
+﻿using Microsoft.EntityFrameworkCore.Storage;
+
+namespace OrderManagementApp.Repositories
 {
     public interface IUnitOfWork
     {
@@ -16,5 +18,7 @@
         StaffRepository StaffRepository { get; }
 
         Task<bool> SaveAsync();
+
+        Task<IDbContextTransaction> BeginTransactionAsync();
     }
 }

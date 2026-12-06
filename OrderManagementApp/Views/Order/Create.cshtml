@@ -1,8 +1,12 @@
 ﻿@model OrderManagementApp.DTO.OrderCreateDTO
 
 @{
+
     ViewData["Title"] = "Create Order";
-    var products = ViewBag.AvailableProducts as List<OrderManagementApp.DTO.ProductSelectDTO>;
+
+    var products = ViewBag.AvailableProducts as List<OrderManagementApp.DTO.ProductSelectDTO>
+
+                        ?? new List<OrderManagementApp.DTO.ProductSelectDTO>();
 }
 
 <div class="row justify-content-center">
@@ -16,6 +20,10 @@
                     Select products and quantities to place a new order
                 </p>
 
+                @if (!ViewData.ModelState.IsValid)
+                {
+                    <div asp-validation-summary="All" class="alert alert-danger" role ="alert"></div>
+                }
                 <form asp-action="Create" method="post">
 
                     <div id="order-items-container">

@@ -1,4 +1,5 @@
 ﻿
+using Microsoft.EntityFrameworkCore.Storage;
 using OrderManagementApp.Data;
 
 namespace OrderManagementApp.Repositories
@@ -24,6 +25,11 @@ namespace OrderManagementApp.Repositories
         public ProductRepository ProductRepository => new(_context);
 
         public StaffRepository StaffRepository => new(_context);
+
+        public async Task<IDbContextTransaction> BeginTransactionAsync()
+        {
+            return await _context.Database.BeginTransactionAsync();
+        }
 
         public async Task<bool> SaveAsync()
         {

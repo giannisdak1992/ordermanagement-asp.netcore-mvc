@@ -21,6 +21,16 @@ namespace OrderManagementApp.Repositories
             return true;
         }
 
+        public async Task<bool> TryDecreaseStockAtomicAsync(int productId, int quantity)
+        {
+            if (quantity <= 0) return false;
+
+            int affectedRows = await _context.Inventories
+                .Where(i => i.ProductId == productId && i.Stock >= quantity)
+                .ExecuteUpdateAsync(setters => setters
+                    .SetProperty(i => i.Stock, i => i.Stock - quantity));
+            return true;
+        }
         public async Task<Inventory?> GetByProductIdAsync(int productId)
         {
             return await _context.Inventories

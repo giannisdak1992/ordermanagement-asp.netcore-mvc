@@ -10,6 +10,7 @@ namespace OrderManagementApp.Repositories
         Task<bool> IncreaseStockAsync(int productId, int quantity);
         Task<bool> DecreaseStockAsync(int productId, int quantity);
 
+        Task<bool> TryDecreaseStockAtomicAsync(int productId, int quantity);
         Task<bool> HasSufficientStockAsync(int productId, int requestedQuantity);
 
         Task<IEnumerable<Inventory>> GetAvailableProductsAsync();

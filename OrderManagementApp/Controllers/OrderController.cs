@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using OrderManagementApp.Core.Filters;
 using OrderManagementApp.Data;
 using OrderManagementApp.DTO;
+using OrderManagementApp.Exceptions;
 using OrderManagementApp.Services;
 using System.Linq.Expressions;
 using System.Security.Claims;
@@ -22,29 +23,45 @@ namespace OrderManagementApp.Controllers
         [HttpGet]
         public async  Task<IActionResult> Create()
         {
-            var products = await _applicationService.ProductService.GetAvailableProductsAsync();
-            ViewBag.AvailableProducts = products;
+            await LoadAvailableProductsAsync()
             return View(new OrderCreateDTO {Items = new List<OrderItemCreateDTO> { new OrderItemCreateDTO() }  });
         }
 
         [HttpPost]
-
+        [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(OrderCreateDTO dto)
         {
             if (!ModelState.IsValid)
+            {
+                // the view needs the product list again, otherwise it crashed
+                await LoadAvailableProductsAsync();
                 return View(dto);
-
+            }
+                
             int userId = int.Parse(
                 User.FindFirstValue(ClaimTypes.NameIdentifier)!
             );
-
-            var order = await _applicationService
-                .OrderService
-                .CreateOrderAsync(userId, dto);
-
-            return RedirectToAction("Details", new { orderId = order.Id });
+            try
+            {
+                var order = await _applicationService.OrderService.CreateOrderAsync(userId, dto);
+                return RedirectToAction("Details", new { orderId = order.Id });
+            }
+            
+            catch (AppException ex)
+            {
+                ModelState.AddModelError(string.Empty, ex.Message);
+                await LoadAvailableProductsAsync();
+                return View(dto);
+            }
         }
-
+        /// <summary>
+        /// Loads the products that are in stock, for the product dropdown of the create view.
+        /// </summary>
+     
+        private async Task LoadAvailableProductsAsync()
+        {
+            ViewBag.AvailableProducts = await _applicationService.ProductService.GetAvailableProductsAsync();
+        }
         [HttpGet]
         public async Task<IActionResult> Details(int orderId)
         {

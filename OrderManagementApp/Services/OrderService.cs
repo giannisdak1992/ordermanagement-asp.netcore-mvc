@@ -37,33 +37,45 @@ namespace OrderManagementApp.Services
                 OrderItems = new List<OrderItem>()
             };
 
-            foreach(var item in dto.Items)
+            await using var transaction = await _unitOfWork.BeginTransactionAsync();
+            try
             {
-                // confirms that product exists
-                var product = await _unitOfWork.ProductRepository.GetAsync(item.ProductId);
-                    
-
-                if (product == null)
-                    throw new EntityNotFoundException("Product", $"Product with id {item.ProductId} not found");
-
-
-                // if the product exists then the stock decreases according to the quantity
-                var decreaseStock = await _unitOfWork.InventoryRepository.DecreaseStockAsync(item.ProductId, item.Quantity);
-
-                if (!decreaseStock)
-                    throw new InvalidArgumentException(
-                        "Stock",
-                        $"Not enough stock for product {product.Description}");
-
-                order.OrderItems.Add(new OrderItem
+                foreach (var item in dto.Items)
                 {
-                    ProductId = product.Id,
-                    Quantity = item.Quantity,
-                    UnitPrice = product.Price
-                });
+                    if (item.Quantity <= 0)
+                        throw new InvalidArgumentException("Quantity", "Quantity must be at least 1");
+                    
+                    //confirms that product exists
+                    var product = await _unitOfWork.ProductRepository.GetAsync(item.ProductId);
+                    if (product == null)
+                        throw new EntityNotFoundException("Product", $"Product with id {item.ProductId} not found");
+                    //check and decrease stock in a single atomic statement (prevent overselling)
+                    var stockDecreased = await _unitOfWork.InventoryRepository
+                        .TryDecreaseStockAtomicAsync(item.ProductId, item.Quantity);
+
+                    if (!stockDecreased)
+                        throw new InvalidArgumentException("Stock", $"Not enough stock for product {product.Description}");
+
+                    order.OrderItems.Add(new OrderItem
+                    {
+                        ProductId = product.Id,
+                        Quantity = item.Quantity,
+                        UnitPrice = product.Price
+                    });
+                }
+
+                await _unitOfWork.OrderRepository.AddAsync(order);
+                await _unitOfWork.SaveAsync();
+
+                await transaction.CommitAsync();
             }
-            await _unitOfWork.OrderRepository.AddAsync(order);
-            await _unitOfWork.SaveAsync();
+            catch (Exception ex)
+            {
+                // undo any stock decreases made so far
+                await transaction.RollbackAsync();
+                _logger.LogWarning("Order creation for user {UserId} failed and was rolled back: {Message}", userId, ex.Message);
+                throw;
+            }
 
             return order;
         }
