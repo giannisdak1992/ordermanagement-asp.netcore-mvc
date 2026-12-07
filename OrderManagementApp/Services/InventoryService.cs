@@ -1,5 +1,4 @@
-﻿using AutoMapper;
-using OrderManagementApp.DTO;
+﻿using OrderManagementApp.DTO;
 using OrderManagementApp.Repositories;
 using Serilog;
 
@@ -8,13 +7,11 @@ namespace OrderManagementApp.Services
     public class InventoryService : IInventoryService
     {
         private readonly IUnitOfWork _unitOfWork;
-        private readonly IMapper _mapper;
         private readonly ILogger<InventoryService> _logger = new LoggerFactory().AddSerilog().CreateLogger<InventoryService>();
 
-        public InventoryService(IUnitOfWork unitOfWork, IMapper mapper)
+        public InventoryService(IUnitOfWork unitOfWork)
         {
             _unitOfWork = unitOfWork;
-            _mapper = mapper;
         }
 
         /// <summary>

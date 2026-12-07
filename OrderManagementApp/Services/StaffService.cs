@@ -1,5 +1,4 @@
-﻿using AutoMapper;
-using OrderManagementApp.Core.Enums;
+﻿using OrderManagementApp.Core.Enums;
 using OrderManagementApp.Data;
 using OrderManagementApp.DTO;
 using OrderManagementApp.Exceptions;
@@ -12,13 +11,11 @@ namespace OrderManagementApp.Services
     public class StaffService : IStaffService
     {
         private readonly IUnitOfWork _unitOfWork;
-        private readonly IMapper _mapper;
         private readonly ILogger<StaffService> _logger = new LoggerFactory().AddSerilog().CreateLogger<StaffService>();
 
-        public StaffService(IUnitOfWork unitOfWork, IMapper mapper)
+        public StaffService(IUnitOfWork unitOfWork)
         {
             _unitOfWork = unitOfWork;
-            _mapper = mapper;
         }
 
         /// <summary>

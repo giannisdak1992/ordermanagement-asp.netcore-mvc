@@ -1,5 +1,4 @@
-﻿using AutoMapper;
-using OrderManagementApp.Data;
+﻿using OrderManagementApp.Data;
 using OrderManagementApp.DTO;
 using OrderManagementApp.Exceptions;
 using OrderManagementApp.Repositories;
@@ -10,13 +9,11 @@ namespace OrderManagementApp.Services
     public class OrderItemService : IOrderItemService
     {
         private readonly IUnitOfWork _unitOfWork;
-        private readonly IMapper _mapper;
         private readonly ILogger<OrderItemService> _logger = new LoggerFactory().AddSerilog().CreateLogger<OrderItemService>();
 
-        public OrderItemService(IUnitOfWork unitOfWork, IMapper mapper)
+        public OrderItemService(IUnitOfWork unitOfWork)
         {
             _unitOfWork = unitOfWork;
-            _mapper = mapper;
         }
 
         public async Task<IEnumerable<OrderItem>> GetOrderItemsByOrderIdAsync(int orderId)

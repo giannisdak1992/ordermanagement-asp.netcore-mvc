@@ -1,5 +1,4 @@
-﻿using AutoMapper;
-using OrderManagementApp.Core.Filters;
+﻿using OrderManagementApp.Core.Filters;
 using OrderManagementApp.Data;
 using OrderManagementApp.DTO;
 using OrderManagementApp.Models;
@@ -12,13 +11,11 @@ namespace OrderManagementApp.Services
     public class UserService : IUserService
     {
         private readonly IUnitOfWork _unitOfWork;
-        private readonly IMapper _mapper;
         private readonly ILogger<UserService> _logger = new LoggerFactory().AddSerilog().CreateLogger<UserService>();
 
-        public UserService(IUnitOfWork unitOfWork, IMapper mapper)
+        public UserService(IUnitOfWork unitOfWork)
         {
             _unitOfWork = unitOfWork;
-            _mapper = mapper;
         }
         /// <summary>
         /// returns a paginated list of users applying optional filters.

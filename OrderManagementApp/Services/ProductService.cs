@@ -1,5 +1,4 @@
-﻿using AutoMapper;
-using OrderManagementApp.Data;
+﻿using OrderManagementApp.Data;
 using OrderManagementApp.DTO;
 using OrderManagementApp.Exceptions;
 using OrderManagementApp.Models;
@@ -11,13 +10,11 @@ namespace OrderManagementApp.Services
     public class ProductService : IProductService
     {
         private readonly IUnitOfWork _unitOfWork;
-        private readonly IMapper _mapper;
         private readonly ILogger<ProductService> _logger = new LoggerFactory().AddSerilog().CreateLogger<ProductService>();
 
-        public ProductService(IUnitOfWork unitOfWork, IMapper mapper)
+        public ProductService(IUnitOfWork unitOfWork)
         {
             _unitOfWork = unitOfWork;
-            _mapper = mapper;
         }
 
         /// <summary>

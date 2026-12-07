@@ -1,5 +1,4 @@
-﻿using AutoMapper;
-using OrderManagementApp.Core.Filters;
+﻿using OrderManagementApp.Core.Filters;
 using OrderManagementApp.Data;
 using OrderManagementApp.DTO;
 using OrderManagementApp.Exceptions;
@@ -11,12 +10,10 @@ namespace OrderManagementApp.Services
     public class OrderService : IOrderService
     {
         private readonly IUnitOfWork _unitOfWork;
-        private readonly IMapper _mapper;
         private readonly ILogger<OrderService> _logger = new LoggerFactory().AddSerilog().CreateLogger<OrderService>();
-        public OrderService(IUnitOfWork unitOfWork, IMapper mapper)
+        public OrderService(IUnitOfWork unitOfWork)
         {
             _unitOfWork = unitOfWork;
-            _mapper = mapper;
         }
         /// <summary>
         /// Creates a new order for a specific customer.

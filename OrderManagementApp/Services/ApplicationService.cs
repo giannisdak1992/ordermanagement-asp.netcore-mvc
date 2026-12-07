@@ -1,5 +1,4 @@
-﻿using AutoMapper;
-using OrderManagementApp.Repositories;
+﻿using OrderManagementApp.Repositories;
 
 namespace OrderManagementApp.Services
 {
@@ -7,29 +6,27 @@ namespace OrderManagementApp.Services
     {
 
         private readonly IUnitOfWork _unitOfWork;
-        private readonly IMapper _mapper;
       
 
 
-        public ApplicationService(IUnitOfWork unitOfWork, IMapper mapper)
+        public ApplicationService(IUnitOfWork unitOfWork )
         {
             _unitOfWork = unitOfWork;
-            _mapper = mapper;
         }
 
-        public CustomerService CustomerService => new(_unitOfWork, _mapper);
+        public CustomerService CustomerService => new(_unitOfWork);
 
-        public OrderItemService OrderItemService => new(_unitOfWork, _mapper);
+        public OrderItemService OrderItemService => new(_unitOfWork);
 
-        public ProductService ProductService => new(_unitOfWork, _mapper);
+        public ProductService ProductService => new(_unitOfWork);
 
-        public StaffService StaffService => new(_unitOfWork, _mapper);
+        public StaffService StaffService => new(_unitOfWork);
 
-        public UserService UserService => new(_unitOfWork, _mapper);
+        public UserService UserService => new(_unitOfWork);
 
-        public OrderService OrderService => new(_unitOfWork, _mapper);
+        public OrderService OrderService => new(_unitOfWork);
 
-        public InventoryService InventoryService => new(_unitOfWork, _mapper);
+        public InventoryService InventoryService => new(_unitOfWork);
 
     }
 }
