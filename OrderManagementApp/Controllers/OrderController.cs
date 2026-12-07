@@ -23,7 +23,7 @@ namespace OrderManagementApp.Controllers
         [HttpGet]
         public async  Task<IActionResult> Create()
         {
-            await LoadAvailableProductsAsync()
+            await LoadAvailableProductsAsync();
             return View(new OrderCreateDTO {Items = new List<OrderItemCreateDTO> { new OrderItemCreateDTO() }  });
         }
 
