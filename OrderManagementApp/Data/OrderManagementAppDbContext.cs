@@ -92,6 +92,7 @@ namespace OrderManagementApp.Data
                 entity.Property(e => e.InsertedAt)
               .ValueGeneratedOnAdd()
               .HasDefaultValueSql("GETUTCDATE()");
+                entity.Property(e => e.UnitPrice).HasPrecision(18, 2);
                 entity.Property(e => e.ModifiedAt)
                     .ValueGeneratedOnAddOrUpdate()
                     .HasDefaultValueSql("GETUTCDATE()");
@@ -105,6 +106,7 @@ namespace OrderManagementApp.Data
                 entity.Property(e => e.InsertedAt)
               .ValueGeneratedOnAdd()
               .HasDefaultValueSql("GETUTCDATE()");
+                entity.Property(e => e.Price).HasPrecision(18, 2);
                 entity.Property(e => e.ModifiedAt)
                     .ValueGeneratedOnAddOrUpdate()
                     .HasDefaultValueSql("GETUTCDATE()");

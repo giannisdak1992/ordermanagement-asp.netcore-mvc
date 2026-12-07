@@ -10,17 +10,6 @@ namespace OrderManagementApp.Repositories
         {
         }
 
-        public async Task<bool> DecreaseStockAsync(int productId, int quantity)
-        {
-            if (quantity <= 0) return false;
-
-            var inventory = await GetByProductIdAsync(productId);
-            if (inventory == null || inventory.Stock < quantity) return false;
-
-            inventory.Stock -= quantity;
-            return true;
-        }
-
         public async Task<bool> TryDecreaseStockAtomicAsync(int productId, int quantity)
         {
             if (quantity <= 0) return false;
