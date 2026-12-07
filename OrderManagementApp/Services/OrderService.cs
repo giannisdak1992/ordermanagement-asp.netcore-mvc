@@ -10,10 +10,11 @@ namespace OrderManagementApp.Services
     public class OrderService : IOrderService
     {
         private readonly IUnitOfWork _unitOfWork;
-        private readonly ILogger<OrderService> _logger = new LoggerFactory().AddSerilog().CreateLogger<OrderService>();
-        public OrderService(IUnitOfWork unitOfWork)
+        private readonly ILogger<OrderService> _logger;
+        public OrderService(IUnitOfWork unitOfWork, ILogger<OrderService> logger)
         {
             _unitOfWork = unitOfWork;
+            _logger = logger;
         }
         /// <summary>
         /// Creates a new order for a specific customer.

@@ -7,11 +7,12 @@ namespace OrderManagementApp.Services
     public class InventoryService : IInventoryService
     {
         private readonly IUnitOfWork _unitOfWork;
-        private readonly ILogger<InventoryService> _logger = new LoggerFactory().AddSerilog().CreateLogger<InventoryService>();
+        private readonly ILogger<InventoryService> _logger;
 
-        public InventoryService(IUnitOfWork unitOfWork)
+        public InventoryService(IUnitOfWork unitOfWork, ILogger<InventoryService> logger)
         {
             _unitOfWork = unitOfWork;
+            _logger = logger;
         }
 
         /// <summary>

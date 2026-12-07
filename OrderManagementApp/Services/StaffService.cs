@@ -11,11 +11,12 @@ namespace OrderManagementApp.Services
     public class StaffService : IStaffService
     {
         private readonly IUnitOfWork _unitOfWork;
-        private readonly ILogger<StaffService> _logger = new LoggerFactory().AddSerilog().CreateLogger<StaffService>();
+        private readonly ILogger<StaffService> _logger;
 
-        public StaffService(IUnitOfWork unitOfWork)
+        public StaffService(IUnitOfWork unitOfWork, ILogger<StaffService> logger)
         {
             _unitOfWork = unitOfWork;
+            _logger = logger;
         }
 
         /// <summary>

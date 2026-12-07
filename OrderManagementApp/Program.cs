@@ -34,8 +34,6 @@ namespace OrderManagementApp
             builder.Services.AddScoped<IApplicationService, ApplicationService>();
             builder.Services.AddScoped<IInventoryService, InventoryService>();
             builder.Services.AddLogging();
-
-            builder.Services.AddScoped<IApplicationService, ApplicationService>();
            
             // Add services to the container.
             builder.Services.AddControllersWithViews();

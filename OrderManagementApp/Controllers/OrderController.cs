@@ -130,17 +130,12 @@ namespace OrderManagementApp.Controllers
         public async Task<IActionResult> Index()
         {
             var userIdClaim = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
-            Console.WriteLine("UserId from claim: " + userIdClaim);
-
             if (string.IsNullOrEmpty(userIdClaim))
                 return Unauthorized();
 
             int userId = int.Parse(userIdClaim);
 
             var orders = await _applicationService.OrderService.GetOrdersByStaffAsync(userId);
-
-            Console.WriteLine("Orders count: " + orders.Count);
-
             return View(orders);
         }
        

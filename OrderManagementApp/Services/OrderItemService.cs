@@ -9,11 +9,12 @@ namespace OrderManagementApp.Services
     public class OrderItemService : IOrderItemService
     {
         private readonly IUnitOfWork _unitOfWork;
-        private readonly ILogger<OrderItemService> _logger = new LoggerFactory().AddSerilog().CreateLogger<OrderItemService>();
+        private readonly ILogger<OrderItemService> _logger;
 
-        public OrderItemService(IUnitOfWork unitOfWork)
+        public OrderItemService(IUnitOfWork unitOfWork, ILogger<OrderItemService> logger)
         {
             _unitOfWork = unitOfWork;
+            _logger = logger;
         }
 
         public async Task<IEnumerable<OrderItem>> GetOrderItemsByOrderIdAsync(int orderId)

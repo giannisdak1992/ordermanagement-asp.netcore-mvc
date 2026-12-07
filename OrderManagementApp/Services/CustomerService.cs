@@ -12,10 +12,11 @@ namespace OrderManagementApp.Services
     public class CustomerService : ICustomerService
     {
         private readonly IUnitOfWork _unitOfWork;
-        private readonly ILogger<CustomerService> _logger = new LoggerFactory().AddSerilog().CreateLogger<CustomerService>();
-        public CustomerService(IUnitOfWork unitOfWork)
+        private readonly ILogger<CustomerService> _logger;
+        public CustomerService(IUnitOfWork unitOfWork, ILogger<CustomerService> logger)
         {
             _unitOfWork = unitOfWork;
+            _logger = logger;
         }
 
         /// <summary>
